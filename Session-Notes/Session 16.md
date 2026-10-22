@@ -42,7 +42,7 @@ type: sessNote
 	- not David
 	- immortal
 	- failure, their devote
-	- Sylandria, the blood weaver
+	- serves Sylandria, the blood weaver
 	- Man in Keswindi, had a son, has quite the gift inside him, he used it, divine the names
 	- There is a way in the future, the nine could fall
 	- He wants to end, his life should've ended 

@@ -25,7 +25,7 @@ type: sessNote
 		- reward: a guards death on our hands
 			- achieve the goal and the guards death investigation closes
 - Library
-	- Mirabel Dorm
+	- Mirabel Dorn
 		- human woman
 		- born 52 years ago
 		- was a former follower and cleric of Mars, based in the knowledge domain

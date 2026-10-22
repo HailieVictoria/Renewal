@@ -8,7 +8,7 @@ type: sessNote
 - Draphilir
 	- used to live on the coast
 	- one of the nine tried to do something about disaster passage and failed
-- Palace of Light
+	- Palace of Light
 	- "stupid fucking pendyll" 
 	- Amakys needs to do her job better (in reference to stolen eyes)
 		- she's supposed to keep beasts at bay

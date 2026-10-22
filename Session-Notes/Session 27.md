@@ -39,5 +39,5 @@ type: sessNote
 			- sends to be, one that can tap into a leylines 
 		- Siege
 		- Argon
-	- Victorious at Kogakura, slowed Mirabell? Witnessed a miracle, Old God Voreth, Seek out Aveline at Palace she was with us. Just killed Stuhac at Shadowkeep
+	- Victorious at Kogakura, slowed Mirabel? Witnessed a miracle, Old God Voreth, Seek out Aveline at Palace she was with us. Just killed Stuhac at Shadowkeep
 	- I HATE JAKE PAYNE  I HATE JAKE PAYNE I HATE JAKE PAYNE
