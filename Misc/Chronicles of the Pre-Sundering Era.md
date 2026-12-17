@@ -25,7 +25,8 @@ Theuron's solution was as elegant as it was impossible. Using precisely placed c
 
 On Ulm itself, he constructed a temple housing what he called the Astral Calibrator—a device that, according to his notes, maintained the boundary "between what is and what seeks to enter." The temple remains a place of pilgrimage for scholars, though few understand the true purpose of the device within. 
 
-The Planar Alignment of Movasi When the island of Movasi faced ecological collapse due to an unknown blight, Theuron proposed a solution so audacious that many deemed it impossible: a controlled merger with the Feywild itself. By placing specially cultivated "anchor plants" at the four cardinal points of the island and performing a ritual of unprecedented complexity, he created a stable overlap between the material plane and the realm of fey.
+The Planar Alignment of Movasi 
+When the island of Movasi faced ecological collapse due to an unknown blight, Theuron proposed a solution so audacious that many deemed it impossible: a controlled merger with the Feywild itself. By placing specially cultivated "anchor plants" at the four cardinal points of the island and performing a ritual of unprecedented complexity, he created a stable overlap between the material plane and the realm of fey.
 The result was nothing short of miraculous. The dying island bloomed with renewed life, its ecosystem revitalized by the gentle infusion of fey magic. Plants grew in impossible colors, the air itself seemed to sing with vitality, and the inhabitants found their lifespans extended and their connection to nature deepened. 
 
 Before departing, Theuron left strict instructions for maintaining the anchor plants, warning that their failure would cause the merger to "accelerate beyond control." To this day, the people of Movasi tend these plants with religious devotion, understanding that their paradise exists in delicate balance. 
