@@ -119,3 +119,48 @@ green red white yellow purple purple blue blue
 3. Red can't be with a Purple unless Green is there too.
 4. Green can't be with a Blue unless Red is there too.
 5. Yellow can be alone. It can't be with any other gem unless White is there too.
+
+Maya saves the day (the program, not the person)
+
+
+Room 5
+
+6 Bricks
+Names
+Blank spots
+
+- Malek - Tylos - Fail -> Pass
+- Kaizen - Polly - Pass
+- Peace - Hesper - Pass
+- Wizz Wag - Ofiren - Fail
+- Calyx - Ethel - Fail
+- Elias - Elephoy - Fail
+
+Room 6
+Astrolade
+- 3 Flag holders, 1 missing 
+- Astrolade spins, stops and a voice goes
+- Learn the world by its shape
+- Every god was a mortal once
+- Prayer is fuel
+- Prayer is slow money
+- Blood is faster
+- learn what temples are in a hurry
+- every spell is a withdraw
+- every body dies twice
+- the second death is the real one
+- be remembered, literally 
+- the old gods arent as dead
+- say the name you were taught to a blood shamen
+	- under a name she has never heard
+- The nine are a munity
+- The sun is awake, and goes where it is sung
+- There is a second sun that never sets and no one prays to it
+	- our soul was poured from it
+- this world has ended twice already
+	- each has had an event that ended it twice
+	- the third is young
+	- the end is coming
+	- a god is easiest to steal when it is born
+- learn to tell a quiet god from a dead one
+- each of them is wrong in an interesting way, found out why
