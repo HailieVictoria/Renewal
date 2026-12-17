@@ -3,6 +3,7 @@ endLoc:
 sessionNum:
 date:
 type: sessNote
+Link: https://youtube.com/live/wnMevdyXwps?feature=share
 ---
 ## Session Notes
 

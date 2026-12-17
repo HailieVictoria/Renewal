@@ -3,5 +3,6 @@
   "cssTheme": "ITS Theme",
   "theme": "system",
   "textFontFamily": "Comic Sans MS",
-  "baseFontSize": 18
+  "baseFontSize": 18,
+  "showRibbon": true
 }

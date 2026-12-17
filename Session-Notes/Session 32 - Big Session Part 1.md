@@ -3,6 +3,7 @@ endLoc:
 sessionNum:
 date:
 type: sessNote
+Link: https://youtube.com/live/qEU4zlWCeiM?feature=share
 ---
 ## Session Notes
 - We meet the homies!
